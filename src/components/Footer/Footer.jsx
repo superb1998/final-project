@@ -2,7 +2,7 @@ import React from 'react'
 
 const Footer = () => {
   return (
-    <div>Footer</div>
+    <div>&copy; {new Date().getFullYear()}ApplePhoneStore | All rights reserved.</div>
   )
 }
 

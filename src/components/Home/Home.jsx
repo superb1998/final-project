@@ -1,9 +1,9 @@
 import React from 'react'
 import Product from '../Product/Product'
-import iphone1 from '../../../public/assets/images/home/img1.jpg'
-import iphone2 from '../../../public/assets/images/home/img2.jpg'
-import iphone3 from '../../../public/assets/images/home/img3.jpg'
-import iphone4 from '../../../public/assets/images/home/img4.jpg'
+import image1 from '../../../public/assets/images/home/image1.jpg'
+import image2 from '../../../public/assets/images/home/image2.jpg'
+import image3 from '../../../public/assets/images/home/image3.jpg'
+import image4 from '../../../public/assets/images/home/image4.jpg'
 
 const Homes = () => {
   return (
@@ -17,16 +17,16 @@ const Homes = () => {
           </div>
           <div class="carousel-inner">
               <div class="carousel-item active">
-                  <img src={iphone1} class="d-block w-100" alt="IPhone" height="500px"/>
+                  <img src={image2} class="d-block w-100" alt="IPhone" height="700px" />
               </div>
               <div class="carousel-item">
-                      <img src={iphone2} class="d-block w-100" alt="IPhone" height="500px"/>
+                      <img src={image1} class="d-block w-100" alt="IPhone" height="700px"/>
               </div>
               <div class="carousel-item">
-                  <img src={iphone3} class="d-block w-100" alt="IPhone" height="500px"/>
+                  <img src={image3} class="d-block w-100" alt="IPhone" height="700px"/>
               </div>
               <div class="carousel-item">
-                  <img src={iphone4} class="d-block w-100" alt="IPhone" height="500px"/>
+                  <img src={image4} class="d-block w-100" alt="IPhone" height="700px"/>
               </div>
             </div>
             <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">

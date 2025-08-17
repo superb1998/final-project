@@ -1,7 +1,7 @@
 #root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
+  max-width: 2000px;
+  margin: 0;
+  padding:2rem;
   text-align: center;
 }
 
@@ -39,4 +39,85 @@
 
 .read-the-docs {
   color: #888;
+}
+
+/* Elegant Login Modal Styles */
+
+/* Modal background overlay with gradient */
+.modal.fade .modal-dialog {
+  transition: transform 0.4s cubic-bezier(0.4,0,0.2,1), opacity 0.4s cubic-bezier(0.4,0,0.2,1);
+  transform: translateY(-40px) scale(0.98);
+  opacity: 0;
+}
+.modal.fade.show .modal-dialog {
+  transform: translateY(0) scale(1);
+  opacity: 1;
+}
+
+.modal-backdrop.show {
+  background: linear-gradient(120deg, #e0eafc 0%, #cfdef3 100%);
+  opacity: 0.95 !important;
+}
+
+/* Modal content */
+.modal-content {
+  border-radius: 18px !important;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.18);
+  border: none;
+}
+
+/* Modal header gradient */
+.modal-header {
+  background: linear-gradient(90deg, #007bff 0%, #00c6ff 100%);
+  color: #fff;
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+  border-bottom: none;
+}
+
+/* Modal body */
+.modal-body {
+  background: #f8fafd;
+  border-bottom-left-radius: 18px;
+  border-bottom-right-radius: 18px;
+}
+
+/* Social buttons */
+.btn-google {
+  background: #db4437;
+  color: #fff;
+  transition: background 0.2s, transform 0.2s;
+}
+.btn-google:hover {
+  background: #c23321;
+  transform: translateY(-2px) scale(1.03);
+}
+
+.btn-facebook {
+  background: #1877f3;
+  color: #fff;
+  transition: background 0.2s, transform 0.2s;
+}
+.btn-facebook:hover {
+  background: #0e5ab6;
+  transform: translateY(-2px) scale(1.03);
+}
+
+/* Submit button animation */
+.btn-primary {
+  box-shadow: 0 2px 8px rgba(0,123,255,0.12);
+  transition: background 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+.btn-primary:hover {
+  background: #0056b3;
+  box-shadow: 0 4px 16px rgba(0,123,255,0.18);
+  transform: translateY(-2px) scale(1.03);
+}
+
+/* Animate close button */
+.btn-close {
+  transition: transform 0.2s;
+}
+.btn-close:hover {
+  transform: rotate(90deg) scale(1.2);
 }

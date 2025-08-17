@@ -11,10 +11,28 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+.navbar{
+  /* background-color: #ffe100 !important; */
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.18);
+}
+
 /* Navbar */
 .navbar-nav li a{
   font-size: 17px;
+  font-weight: 900;
+  border: 1px solid #0c6dfd;
+  padding: 4px;
+  margin-left: 20px;
+  border-radius: 7px;
 }
+
+.navbar-nav li a:hover{
+  background-color: #0c6dfd;
+  color: white !important;
+  font-weight: 900;
+  transition: all 0.3s ease;
+}
+
 
 .navbar-brand{
   letter-spacing: 3px;
